@@ -8,7 +8,7 @@ def Matrix_Trapezoid(n):
             lst.append(j)
    
         matrix.append(lst)
-
+    
     return matrix
 
 n = 3
