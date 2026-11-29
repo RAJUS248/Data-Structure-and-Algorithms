@@ -6,7 +6,7 @@ def Matrix_Trapezoid(n):
         for j in range(i,n+i):
 
             lst.append(j)
-
+   
         matrix.append(lst)
 
     return matrix
