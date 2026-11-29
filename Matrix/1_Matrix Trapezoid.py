@@ -9,7 +9,7 @@ def Matrix_Trapezoid(n):
    
         matrix.append(lst)
     
-    return matrix
+    return matrix     
 
 n = 3
 # print(Matrix_Trapezoid(n))
