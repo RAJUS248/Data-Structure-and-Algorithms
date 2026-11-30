@@ -11,7 +11,7 @@ class Rectangle(Shape):
         super().__init__(name)
         self.length = length
         self.width = width
-
+   
     def area(self): # method over loading
         super().area()
         print(f"area of rectangle {self.length * self.width}")
