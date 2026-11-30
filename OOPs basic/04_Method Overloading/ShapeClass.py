@@ -5,7 +5,7 @@ class Shape:
     def area(self):
         print("Area not defined for generic shape")  
 
-class Rectangle(Shape):
+class Rectangle(Shape):    
 
     def __init__(self, name,length,width):
         super().__init__(name)
