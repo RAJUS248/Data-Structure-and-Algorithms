@@ -3,7 +3,7 @@ class Shape:
         self.name = name
 
     def area(self):
-        print("Area not defined for generic shape")
+        print("Area not defined for generic shape")  
 
 class Rectangle(Shape):
 
