@@ -9,7 +9,7 @@ def vote(n,k,v,m):
             zero.append(m[i])   
   
         else:
-            one.append(m[i])
+            one.append(m[i])   
 
     if zero is not None:
         s0 = sum(zero)
