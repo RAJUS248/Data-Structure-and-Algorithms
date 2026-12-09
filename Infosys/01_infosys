@@ -5,7 +5,7 @@ def vote(n,k,v,m):
 
     for i in range(n):
   
-        if v[i] == 0:
+        if v[i] == 0:   
             zero.append(m[i]) 
   
         else:
