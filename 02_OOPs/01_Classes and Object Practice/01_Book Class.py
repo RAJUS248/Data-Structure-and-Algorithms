@@ -2,7 +2,7 @@ class Book:
 
     def __init__(self,name,auother):
         self.name = name
-        self.auother = auother
+        self.auother = auother   
 
     
     def info(self):
