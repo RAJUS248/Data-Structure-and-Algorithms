@@ -7,7 +7,7 @@ class Book:
     
     def info(self):
         print(f"name of book is {self.name} and written by {self.auother}")
-    
+       
     
 book = Book('1989','raja')
 book.info()
