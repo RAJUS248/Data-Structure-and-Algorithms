@@ -9,7 +9,7 @@ class Book:
 
         print(f"Book: {self.title} by {self.author}")    
         
-book1 = Book("OOPs" ,"raja" )
+book1 = Book("OOPs" ,"raja" )   
 book2 = Book("matric 1989", "jyoti baradur")
 
 book1.info()   
