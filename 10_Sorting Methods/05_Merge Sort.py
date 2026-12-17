@@ -6,7 +6,7 @@ def selection_sort(arr):
         return arr
     
     res = []
-    for i in range(n):
+    for i in range(n):   
         min_idx = i
 
         for j in range(i+1,n):
