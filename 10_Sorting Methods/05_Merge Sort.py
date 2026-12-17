@@ -4,7 +4,7 @@ def selection_sort(arr):
 
     if n <= 1:
         return arr
-    
+     
     res = []
     for i in range(n):   
         min_idx = i
