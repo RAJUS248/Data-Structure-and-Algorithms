@@ -4,7 +4,7 @@ class Animal(ABC):
     @abstractmethod
 
     def sound(self):
-        pass
+        pass   
 
 class Dog(Animal):
     def sound(self):
