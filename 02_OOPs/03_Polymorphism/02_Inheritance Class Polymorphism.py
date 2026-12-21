@@ -14,7 +14,7 @@ class Boat(Vehicle):
     def move(self):
         return 'Sail'
 
-
+  
 class Plane(Vehicle):
 
     def move(self):
