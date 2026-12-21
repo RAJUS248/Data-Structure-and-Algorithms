@@ -11,7 +11,7 @@ class Car(Vehicle):
     
 class Boat(Vehicle):  
 
-    def move(self):
+    def move(self):    
         return 'Sail'
 
   
