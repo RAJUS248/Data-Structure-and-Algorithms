@@ -9,7 +9,7 @@ stack.append(40)
 
 print(stack)
 
-# peek
+# peek    
 
 peek = stack[-1]
 print(peek)
