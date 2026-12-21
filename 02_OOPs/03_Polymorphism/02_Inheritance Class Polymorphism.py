@@ -9,7 +9,7 @@ class Vehicle:
 class Car(Vehicle):         
     pass
     
-class Boat(Vehicle):  
+class Boat(Vehicle):     
 
     def move(self):    
         return 'Sail'
