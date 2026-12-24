@@ -6,7 +6,7 @@ class Shape:
         print("Area not defined for generic shape")
 
 class Rectangle(Shape):   
-
+   
     def __init__(self, name,length,width):
         super().__init__(name)
         self.length = length  
