@@ -9,7 +9,7 @@ class Rectangle(Shape):
 
     def __init__(self, name,length,width):
         super().__init__(name)
-        self.length = length
+        self.length = length  
         self.width = width
 
     def area(self): # method over loading
