@@ -4,7 +4,7 @@ def rob_house(arr):
     arr3 = []
     arr4 = []
     for first in range(0,len(arr),2):
-        arr1.append(arr[first])
+        arr1.append(arr[first])   
 
     for sec in range(1,len(arr),2):
         arr2.append(arr[sec])
