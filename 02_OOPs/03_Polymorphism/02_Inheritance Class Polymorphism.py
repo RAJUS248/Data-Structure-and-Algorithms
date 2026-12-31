@@ -5,7 +5,7 @@ class Vehicle:
 
     def move(self):
         return 'Move!'
-
+    
 class Car(Vehicle):         
     pass
     
