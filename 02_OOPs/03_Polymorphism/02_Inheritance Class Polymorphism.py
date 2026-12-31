@@ -7,7 +7,7 @@ class Vehicle:
         return 'Move!'
     
 class Car(Vehicle):         
-    pass
+    pass    
     
 class Boat(Vehicle):     
 
