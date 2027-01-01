@@ -6,7 +6,7 @@ class BankAccount:
 
     def get_balance(self):  
         return self.__balance
-
+   
     def deposit(self, amount):
         
         if amount > 0:
