@@ -8,7 +8,7 @@ class BankAccount:
         return self.__balance
    
     def deposit(self, amount):    
-        
+             
         if amount > 0:
             self.__balance += amount
             print(f"Deposit: {amount}")
