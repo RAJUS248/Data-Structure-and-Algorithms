@@ -4,7 +4,7 @@ class BankAccount:
         self.acc_holder = acc_holder
         self.__balance = balance  # private
 
-    def get_balance(self):
+    def get_balance(self):  
         return self.__balance
 
     def deposit(self, amount):
